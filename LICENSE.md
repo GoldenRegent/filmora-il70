@@ -1,4 +1,4 @@
-# 
+# Secreto Adobe Premiere Pro para PC addons é o melhor Adobe Premiere Pro para PC addons com ferramentas de colaboração e scripts. Seguro, confiável e otimizado para máximo
 
 
 
